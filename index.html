@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#3a8fd4" />
+  <title>Flappy Brodiro — Édition 5LE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game-canvas" aria-label="Flappy Brodiro"></canvas>
+
+    <div id="hud" class="hidden" aria-live="polite">
+      <div class="hud-score-wrap">
+        <span id="hud-score" class="hud-score">0</span>
+      </div>
+      <button id="btn-sound-hud" class="icon-btn" type="button" aria-label="Son" aria-pressed="true">
+        <img id="hud-sound-img" src="assets/ui/icon_sound_on.png" alt="" />
+      </button>
+    </div>
+
+    <section id="screen-menu" class="screen menu-screen">
+      <div class="menu-bg" aria-hidden="true"></div>
+      <div class="menu-content">
+        <p class="edition-tag">Édition 5LE</p>
+        <h1 class="logo">
+          <span class="logo-top">FLAPPY</span>
+          <span class="logo-accent">BRODIRO</span>
+        </h1>
+        <div class="menu-hero" aria-hidden="true">
+          <img src="assets/sprites/fly/brodiro_fly_01.png" alt="" class="menu-duck" />
+        </div>
+        <p class="record-line">
+          <img src="assets/ui/trophy.png" alt="" class="inline-icon" />
+          Meilleur score : <strong id="menu-record">0</strong>
+        </p>
+        <nav class="menu-actions" aria-label="Menu principal">
+          <button id="btn-play" class="btn btn-play" type="button">JOUER</button>
+        </nav>
+        <p class="hint">Clic · Espace · ↑ · Toucher</p>
+      </div>
+    </section>
+
+    <section id="screen-ready" class="screen ready-screen hidden">
+      <div class="ready-panel">
+        <p class="ready-title">Prêt ?</p>
+        <p class="ready-hint">Tape pour battre des ailes !</p>
+      </div>
+    </section>
+
+    <section id="screen-end" class="screen overlay hidden">
+      <div class="panel end-panel">
+        <p id="end-new-record" class="end-new-record hidden">NOUVEAU RECORD !</p>
+        <h2 id="end-message">Brodiro s’est crashé !</h2>
+        <p class="end-score-label">Score</p>
+        <p id="end-score" class="end-score">0</p>
+        <p class="end-best">Meilleur : <strong id="end-best">0</strong></p>
+        <div class="end-actions">
+          <button id="btn-replay" class="btn btn-play" type="button">REJOUER</button>
+          <button id="btn-menu" class="btn btn-ghost" type="button">MENU</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
